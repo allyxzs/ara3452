@@ -47,7 +47,7 @@ module Ara3452
       values.each_with_index do |v, i|
         h = (v / max * 180).round(1)
         x = 60 + i * 110
-        io << %(<rect x="#{x}" y="#{220 - h}" width="70" height="#{h}" rx="8" fill="#2dd4bf"/>)
+        io << %(<rect x="#{x}" y="#{sprintf("%.1f", 220 - h)}" width="70" height="#{sprintf("%.1f", h)}" rx="8" fill="#2dd4bf"/>)
         io << %(<text x="#{x + 35}" y="245" fill="#e8edf2" font-size="15" text-anchor="middle">#{v.round(2)}</text>)
       end
     end
