@@ -1,0 +1,33 @@
+{
+ "n": 3452,
+ "name": "Succulents & Cacti Sowing Calendar",
+ "function": "turns a sowing day for succulent pots into germination, harvest and succession dates",
+ "palette": "#2dd4bf",
+ "layout": "dial",
+ "port": 34520,
+ "defaults": [
+  60.0,
+  14.0,
+  120.0,
+  14.0
+ ],
+ "result": [
+  74.0,
+  180.0,
+  74.0,
+  106.0
+ ],
+ "inputs": [
+  "Sowing day of year (1-365)",
+  "Germination (days)",
+  "Days to harvest",
+  "Succession interval (days)"
+ ],
+ "outputs": [
+  "Germination day",
+  "Harvest day",
+  "Next sowing day",
+  "Season length (days)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"48\" y=\"22\" width=\"24\" height=\"82\" rx=\"12\" fill=\"#2dd4bf\"/><path d=\"M48 56 H32 V38 M72 66 H88 V46\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"11\" stroke-linecap=\"round\"/></svg>"
+}
