@@ -1,0 +1,10 @@
+name: ara3452
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Succulents & Cacti Sowing Calendar — turns a sowing day for succulent pots into germination, harvest and succession dates (ARA 3452, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3452:
+    main: src/main.cr
